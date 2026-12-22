@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Manic Daniel portfolio</title>
+<meta name="description" content="Manic Daniel, software engineer in Chennai. Python, Docker, Kubernetes, AWS, data pipelines and observability.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#dff1f7,#06222e);--ink:light-dark(#06222e,#e6f5fa);--soft:light-dark(#c3e2ec,#0d3444);--bar:light-dark(#6fb0c6,#2f7088);--hot:#ff2e7e;--link:light-dark(#b3004b,#ff8ab5)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:500;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,4vw,40px)}h3{font-size:21px;line-height:1.25}p{margin:0;max-width:66ch}
+a{color:var(--link);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+.band{padding:clamp(40px,6vw,80px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:0 22px;padding:10px max(5vw,16px)}
+nav a{color:inherit;text-decoration:none;line-height:44px}nav a:hover{text-decoration:underline}nav b{margin-right:auto;font:500 18px "Space Grotesk",sans-serif}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:end;padding:clamp(20px,4vw,48px) max(5vw,16px) 0 0}
+.hero h1{font-size:clamp(36px,5vw,52px)}.hero p{margin:18px 0 0;font-size:17px}
+.txt{align-self:center;padding-bottom:clamp(28px,5vw,64px)}
+figure{margin:0}.bars{display:flex;align-items:flex-end;gap:3px;height:clamp(220px,36vw,420px)}
+.bars i{flex:1;background:var(--bar)}.bars i.x{background:var(--hot)}
+figcaption{font-size:14px;padding:0 0 10px max(5vw,16px)}
+.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-block;min-height:48px;padding:11px 20px;border:2px solid var(--ink);border-radius:4px;background:none;color:var(--ink);font:600 16px/22px Inter,sans-serif;text-decoration:none;cursor:pointer}
+.btn.f{background:var(--ink);color:var(--bg)}.btn:hover{border-color:var(--hot)}
+@media(max-width:640px){.hero{grid-template-columns:minmax(0,1fr);padding-right:0}.txt{order:-1;padding:0 16px}.bars{height:200px}}
+</style>
+<nav aria-label="Main"><b>Manic Daniel</b><a href="#work">Work</a><a href="#project">Project</a><a href="#learning">Learning</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<header class="hero">
+<figure><figcaption>Illustration: errors per minute, with the spike my log platform is built to catch</figcaption><div class="bars" id="bars" role="img" aria-label="Bar illustration of steady error counts followed by a sharp spike"></div></figure>
+<div class="txt"><h1>I build Python systems and keep them running</h1>
+<p>I'm Manic Daniel, a software engineer in Chennai with 4+ years on an enterprise multi-tenant SaaS platform. I work on APIs, data pipelines, container deployments and monitoring, with a strong interest in DevOps, MLOps and platform engineering.</p>
+<div class="go"><a class="btn f" href="#contact">Get in touch</a><a class="btn" href="https://github.com/manic-daniel-664">See my GitHub</a></div></div>
+</header>
+<style>
+.figs{background:#06222e;color:#e6f5fa}.figs .in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.figs strong{display:block;font:500 clamp(40px,7vw,76px)/1 "Space Grotesk",sans-serif;margin-bottom:10px}
+.figs div div:first-child strong{color:#ff5c9a}
+@media(max-width:560px){.figs .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band figs" aria-label="Key results"><div class="in">
+<div><strong>60%+</strong>lower report generation latency, from a distributed reporting engine I built</div>
+<div><strong>99.9%</strong>uptime on automated data extraction pipelines</div>
+<div><strong>Millions</strong>of records extracted concurrently with chunked ETL</div>
+</div></section>
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(24px,5vw,72px)}
+.two>div>p{margin-top:12px}.rows{display:grid;gap:26px}.rows p{margin-top:6px}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="work"><div class="in two">
+<div><h2>Work</h2><p><b>Software Engineer</b><br>Infiniti Software Solutions Pvt. Ltd<br>September 2022 to present</p></div>
+<div class="rows">
+<div><h3>Deployment</h3><p>Containerized applications with Docker and deployed them on Kubernetes/OpenShift and AWS.</p></div>
+<div><h3>Monitoring and reliability</h3><p>Built centralized telemetry, structured logging and alerting to speed up production troubleshooting and root cause analysis.</p></div>
+<div><h3>Data pipelines</h3><p>Built a reporting engine with queue-based scheduling and chunked ETL in Pandas and SQL, plus extraction pipelines on asynchronous Celery and Redis workers.</p></div>
+<div><h3>Services and messaging</h3><p>Develop Python services and REST APIs with Django, DRF and FastAPI for high-concurrency transactions. Added Apache Kafka and IBM MQ integrations with retries and dead-letter handling.</p></div>
+<div><h3>Database and team</h3><p>Led PostgreSQL schema design, indexing, query tuning and partitioning. Review code, set coding standards and mentor junior engineers.</p></div>
+</div></div></section>
+<style>
+#project{background:var(--soft)}#project .in>p{margin:14px 0 30px;font-size:17px}
+ol{list-style:none;margin:0 0 32px;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:26px}
+ol li{position:relative;background:var(--bg);padding:18px 16px;border-radius:4px;font-size:15px;line-height:1.45}
+ol b{display:block;font:500 18px/1.2 "Space Grotesk",sans-serif;margin-bottom:8px}
+ol li+li::before{content:"";position:absolute;left:-19px;top:26px;border:7px solid transparent;border-left:11px solid var(--ink)}
+ol li.x{background:var(--hot);color:#1c0010}
+.pts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;margin-bottom:30px}.pts p{margin-top:6px}
+@media(max-width:860px){ol,.pts{grid-template-columns:minmax(0,1fr)}ol li+li::before{left:20px;top:-19px;border:7px solid transparent;border-top:11px solid var(--ink)}}
+</style>
+<section class="band" id="project"><div class="in"><h2>AI Log Intelligence Platform</h2>
+<p>A personal project: event-driven microservices that detect error spikes in real time and use Google Gemini to suggest the root cause and a fix.</p>
+<ol><li><b>Log producer</b>A FastAPI service publishes logs to Kafka</li><li><b>Log parser</b>Turns raw logs into structured events</li><li class="x"><b>Anomaly detector</b>Finds spikes with a Redis sliding window</li><li><b>AI analyzer</b>Gemini explains the incident, saved in PostgreSQL</li><li><b>Insight API</b>Serves incidents and analysis over REST</li></ol>
+<div class="pts"><div><h3>Handles failure</h3><p>Exponential backoff retries, a dead-letter queue and duplicate protection.</p></div><div><h3>Traceable</h3><p>One correlation ID follows each event through every service and into the database.</p></div><div><h3>Easy to run</h3><p>All services start with Docker Compose, and a script runs a full demo.</p></div></div>
+<a class="btn f" href="https://github.com/manic-daniel-664/ai-log-intelligence-platform">View the code on GitHub</a></div></section>
+<style>.quo{border-top:2px solid var(--ink);margin-top:36px;padding-top:24px}.quo p{margin-top:8px}</style>
+<section class="band" id="learning"><div class="in two"><div><h2>Building and learning with others</h2></div>
+<div class="rows">
+<div><h3>Winner, Encode 3.0 hackathon</h3><p>Won with my team at the hackathon run by Infiniti Software Solutions.</p></div>
+<div><h3>Model Context Protocol workshop</h3><p>Set up an MCP server, wrote a custom service and connected it to an app, at a hands-on session by Microsoft Azure User Group Chennai.</p></div>
+<div><h3>Microsoft Build: AI Day, Chennai</h3><p>Built and deployed a working proof of concept with Microsoft AI tools during the event.</p></div>
+<div><h3>Sahaj Software GenAI event</h3><p>Attended talks on LLM agents, fine-tuning and running LLMs in production on Kubernetes.</p></div>
+<div class="quo"><h3>How I use AI at work</h3><p>AI makes development faster, but thoughtful engineering makes it reliable. On a Pandas merge task, an AI fix looked correct but could have broken other cases in the pipeline. I check the whole data flow before I trust a quick answer.</p></div>
+</div></div></section>
+<style>#skills{background:var(--soft)}dl{margin:0;display:grid;gap:18px}dl div{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:4px 20px}dt{font-weight:600}dd{margin:0}@media(max-width:560px){dl div{grid-template-columns:minmax(0,1fr)}}</style>
+<section class="band" id="skills"><div class="in two"><div><h2>Skills</h2><p>B.E. in Electronics and Communications Engineering, Sri Vidya College of Engineering and Technology.</p></div>
+<dl><div><dt>Cloud and CI/CD</dt><dd>AWS, Docker, Docker Compose, Kubernetes, OpenShift, Jenkins, Linux, Git</dd></div>
+<div><dt>Languages</dt><dd>Python, SQL, PHP</dd></div>
+<div><dt>Backend</dt><dd>FastAPI, Django, Django REST Framework, Celery, React.js</dd></div>
+<div><dt>Messaging and data</dt><dd>Apache Kafka, IBM MQ, Redis, PostgreSQL, MySQL, MongoDB, Pandas</dd></div>
+<div><dt>Operations</dt><dd>Structured logging, telemetry, alerting, distributed tracing, root cause analysis</dd></div>
+<div><dt>AI</dt><dd>LLM API integration (Google Gemini), structured output, Model Context Protocol</dd></div></dl></div></section>
+<style>#contact{background:var(--hot);color:#1c0010}#contact p{margin:12px 0 0;font-size:18px}#contact .btn{border-color:#1c0010;color:#1c0010}#contact .f{background:#1c0010;color:#fff}#contact :focus-visible{outline-color:#1c0010}</style>
+<footer class="band" id="contact"><div class="in"><h2>Let's talk about reliable systems</h2>
+<p>I'm based in Chennai. Email me at <b>manicdaniel664@gmail.com</b></p>
+<div class="go"><button class="btn f" id="copy" type="button">Copy email address</button><a class="btn" href="https://www.linkedin.com/in/manic-daniel">LinkedIn</a><a class="btn" href="https://github.com/manic-daniel-664">GitHub</a></div></div></footer>
+<script>
+{
+const v=[12,15,11,17,13,16,12,18,14,11,16,13,15,12,17,14,19,31,58,84,100,91,63];
+document.getElementById('bars').innerHTML=v.map(n=>`<i style="height:${n}%"${n>30?' class="x"':''}></i>`).join('');
+const c=document.getElementById('copy');
+c.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('manicdaniel664@gmail.com');c.textContent='Email copied'}catch{c.textContent='Please copy it from above'}});
+}
+</script>
+</body></html>
